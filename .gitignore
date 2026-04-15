@@ -1,0 +1,17 @@
+# Node
+node_modules/
+dist/
+.npm
+
+# Next.js
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# System
+.DS_Store
+Thumbs.db
