@@ -1,3 +1,10 @@
+import Hero from "@/components/Hero";
+import Link from "next/link";
+
 export default function Home() {
-  return <h1>My webpage</h1>;
+  return (
+    <div>
+      <Hero />
+    </div>
+  );
 }
